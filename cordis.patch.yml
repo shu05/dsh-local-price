@@ -1,0 +1,14 @@
+# dsh-local-price bundle layer — one plugin row.
+#
+# What your local development would have cost on paid models: the Host folds
+# every session's own usage log and converts it into money at the reference
+# rates below. Override rates/activeRate from a profile patch if needed.
+- insert:
+    - id: dsh-local-price
+      name: dsh-local-price
+      config:
+        activeRate: qwen3.8-flash
+        rates:
+          qwen3.8-flash:     { input: 0.15, cacheRead: 0.016, cacheWrite: 0.2, output: 0.47 }
+          deepseek-v4-flash: { input: 0.15, cacheRead: 0.003, cacheWrite: 0,   output: 0.6 }
+          claude-sonnet-4:   { input: 3.0,  cacheRead: 0.3,   cacheWrite: 3.75, output: 15.0 }

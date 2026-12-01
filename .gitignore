@@ -1,0 +1,3 @@
+.folds.json
+*.tgz
+node_modules/

@@ -1,0 +1,40 @@
+{
+  "name": "dsh-local-price",
+  "version": "0.1.4",
+  "description": "Shows what local development would have cost on paid models: token usage of a session tree (lead + all agents) priced at configurable reference rates.",
+  "keywords": [
+    "dsh",
+    "cost",
+    "pricing",
+    "tokens"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "homepage": "https://github.com/shu05/dsh-local-price#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shu05/dsh-local-price.git"
+  },
+  "author": "shu05"
+}

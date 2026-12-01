@@ -1,6 +1,6 @@
 {
   "name": "dsh-local-price",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Shows what local development would have cost on paid models: token usage of a session tree (lead + all agents) priced at configurable reference rates.",
   "keywords": [
     "dsh",

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local development price",
+    "description": "What local work would have cost on paid models: token usage of the whole session tree (chat and every agent) priced at configurable reference rates. A composer readout; clicking it opens a panel with per-session and all-rate totals."
+  }
+}

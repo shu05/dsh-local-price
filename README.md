@@ -3,6 +3,14 @@
 A [DeepSeek Harness](https://www.npmjs.com/package/@deepseek-ai/dsh) plugin that answers one question:
 **what would this development have cost on paid models?**
 
+**По-русски.** Плагин для DeepSeek Harness, который отвечает на один вопрос: **во сколько обошлась бы
+эта разработка, работай ты на платных моделях?** Локальная модель делает работу бесплатной — но токены
+считаются как обычно. Плагин достаёт реальный расход из журналов сессий и считает его по настраиваемой
+таблице тарифов: отдельной строкой весь чат (лид), каждый агент и итог сразу по всем тарифам. Счётчик
+живёт в строке композера рядом с токенами; клик по нему открывает панель с разбивкой — она не исчезает,
+пока не кликнёшь мимо, и текст можно скопировать. Закрытые сессии считаются один раз и переживают рестарт.
+
+
 Running dsh on a local model server (Basalt, strata, llama.cpp, Ollama) makes work feel free. It is not.
 This plugin folds the real token usage out of your session logs and prices it against a
 configurable table of reference rates — so you can see, per chat and across every subagent,

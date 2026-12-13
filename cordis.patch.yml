@@ -7,8 +7,8 @@
     - id: dsh-local-price
       name: dsh-local-price
       config:
-        activeRate: qwen3.8-flash
+        activeRate: qwen4-35b-a3b
         rates:
-          qwen3.8-flash:     { input: 0.15, cacheRead: 0.016, cacheWrite: 0.2, output: 0.47 }
+          qwen4-35b-a3b:     { input: 0.15, cacheRead: 0.016, cacheWrite: 0.2, output: 0.47 }
           deepseek-v4-flash: { input: 0.15, cacheRead: 0.003, cacheWrite: 0,   output: 0.6 }
           claude-sonnet-4:   { input: 3.0,  cacheRead: 0.3,   cacheWrite: 3.75, output: 15.0 }

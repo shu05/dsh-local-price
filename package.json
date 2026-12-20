@@ -1,6 +1,6 @@
 {
   "name": "dsh-local-price",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "description": "Shows what local development would have cost on paid models: token usage of a session tree (lead + all agents) priced at configurable reference rates.",
   "keywords": [
     "dsh",
@@ -24,7 +24,10 @@
       "patch": "./cordis.patch.yml"
     },
     "client": {
-      "platform": "web"
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
     }
   },
   "files": [
